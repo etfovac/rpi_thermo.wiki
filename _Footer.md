@@ -1,0 +1,1 @@
+[rpi_cam](https://github.com/etfovac/rpi_thermo) is maintained by [etfovac](https://github.com/etfovac).
